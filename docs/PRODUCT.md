@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Turn a playful roast into a signer-attributed, shareable transaction artifact.
+Wrap your text in a hashed JSON `claim` record and show how it sizes against the 4,096-byte Solana transaction v1 limit. It generates no roast, records no signer and publishes nothing.
 
 ## User flow
 

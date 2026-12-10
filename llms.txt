@@ -1,17 +1,15 @@
 # roast-onchain
 
-> Turn a playful roast into a signer-attributed, shareable transaction artifact.
+> Static browser tool that wraps text you type in a SHA-256 hashed JSON claim record with a byte meter against Solana's 4,096-byte v1 limit. Despite the name it writes no roasts, records no signer and posts nothing on chain; the text is stored in plain form.
 
 roast-onchain is an open-source repository by nirholas, part of the three.ws ecosystem.
 
 ## Docs
 
 - [README](https://github.com/nirholas/roast-onchain/blob/HEAD/README.md): install, usage and reference
-- [Why this exists](https://github.com/nirholas/roast-onchain/blob/HEAD/README.md#why-this-exists)
-- [Working features](https://github.com/nirholas/roast-onchain/blob/HEAD/README.md#working-features)
-- [Status](https://github.com/nirholas/roast-onchain/blob/HEAD/README.md#status)
-- [Run](https://github.com/nirholas/roast-onchain/blob/HEAD/README.md#run)
-- [Transaction v1 rules](https://github.com/nirholas/roast-onchain/blob/HEAD/README.md#transaction-v1-rules)
+- [What it does](https://github.com/nirholas/roast-onchain/blob/HEAD/README.md#what-it-does)
+- [Run locally](https://github.com/nirholas/roast-onchain/blob/HEAD/README.md#run-locally)
+- [FAQ](https://github.com/nirholas/roast-onchain/blob/HEAD/README.md#faq)
 - [License](https://github.com/nirholas/roast-onchain/blob/HEAD/README.md#license)
 - [AGENTS.md](https://github.com/nirholas/roast-onchain/blob/HEAD/AGENTS.md): guidance for coding agents
 - [Full text for LLMs](https://github.com/nirholas/roast-onchain/blob/HEAD/llms-full.txt): the README inlined
@@ -21,6 +19,6 @@ roast-onchain is an open-source repository by nirholas, part of the three.ws eco
 - [Source](https://github.com/nirholas/roast-onchain)
 - [Issues](https://github.com/nirholas/roast-onchain/issues)
 - [Discussions](https://github.com/nirholas/roast-onchain/discussions)
-- [Homepage](https://three.ws)
+- [Live tool](https://nirholas.github.io/roast-onchain/)
 - [three.ws](https://three.ws): the platform this is part of
 - [All repositories by nirholas](https://github.com/nirholas/nirholas#readme)
